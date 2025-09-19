@@ -1,0 +1,25 @@
+
+# Sample config for paths and table names
+catalog: demo           # set to your UC catalog or remove if not using UC
+schema:  ecom_olist     # schema (database) name
+paths:
+  raw_base: /mnt/olist/raw
+  checkpoints_base: /mnt/olist/chk
+tables:
+  bronze:
+    orders: b_orders_raw
+    order_items: b_order_items_raw
+    customers: b_customers_raw
+    products: b_products_raw
+    payments: b_payments_raw
+  silver:
+    orders: s_orders
+    order_items: s_order_items
+    customers: s_customers
+    products: s_products
+    payments: s_payments
+    calendar: s_calendar
+  gold:
+    daily_sales: g_daily_sales
+    product_perf: g_product_perf
+    customer_360: g_customer_360
